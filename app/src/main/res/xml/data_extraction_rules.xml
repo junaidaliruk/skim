@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- Android Keystore keys are non-transferable; never back up encrypted API keys. -->
+        <exclude domain="sharedpref" path="skim_api_key_vault.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="skim_api_key_vault.xml" />
+    </device-transfer>
+</data-extraction-rules>

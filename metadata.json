@@ -1,0 +1,6 @@
+{
+  "name": "Skim",
+  "description": "Lightweight voice and screen assistant engineered for 32-bit Android 11 phones with 3 GB RAM, featuring offline quick commands, optional Accessibility screen guidance, a floating companion bubble, and fast cloud AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

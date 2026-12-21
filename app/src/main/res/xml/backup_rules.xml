@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Android Keystore keys are non-transferable; never back up encrypted API keys. -->
+    <exclude domain="sharedpref" path="skim_api_key_vault.xml" />
+</full-backup-content>
